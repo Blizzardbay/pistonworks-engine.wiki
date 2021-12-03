@@ -1,4 +1,4 @@
-General Information
+General Information\n
 Created By: Darrian Corkadel
 Project Started:
 License: BSD 3 
