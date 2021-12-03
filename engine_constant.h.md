@@ -18,9 +18,10 @@
 ### Functions
 >**Function:**
 #### Function
->**Purpose:**
-##### Parameters
->**Parameter**
+>**Purpose:**\
+**Parameters:** X\
+**(1):**\
+**(1.Purpose):**
 
 ### Mutators
 ### Accessors
