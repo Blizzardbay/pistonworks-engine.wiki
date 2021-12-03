@@ -21,7 +21,7 @@
 >**Purpose:**\
 **Parameters:** X\
 **(1):**\
-**(1.Purpose):**
+**Purpose:**
 
 ### Mutators
 ### Accessors
