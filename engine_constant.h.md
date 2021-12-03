@@ -14,7 +14,7 @@
 ## Class Engine_Constant
 >**Description:** Engine_Constant hold engine wide information for many other classes to use. This is non-specific engine information that usually is updated every frame with a few exceptions. Information within the class is hidden though accessor functions.
 ### Constructors
->**Static Class**
+>**No Constructor**
 ### Functions
 >**Function:**
 #### Function
