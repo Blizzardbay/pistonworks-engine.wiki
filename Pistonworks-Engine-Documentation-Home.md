@@ -2,7 +2,7 @@
 The pistonworks-engine documentation will be separated into first general information about the project. Then it will break into each file and give extensive details on each function purpose, function return, function parameters and function access. It will also give extensive class information. Finally the documentation will document how the file system works and how to set up a game and or events for a game.
 # General Information
 >**Created By:** Darrian Corkadel\
-**Project Started:**\
+**Project Started:** March 19, 2020\
 **License:** BSD 3\
 **Language:** English\
 **Programming Language:** C++
