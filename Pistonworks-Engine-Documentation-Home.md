@@ -6,6 +6,8 @@ The pistonworks-engine documentation will be separated into first general inform
 **License:** BSD 3\
 **Language:** English\
 **Programming Language:** C++
+**Language Version:** Preview - Features from the Latest C++ Working Draft (/std:c++latest)
+**Architecture** x64
 # Style
 >**Style:** Snake Case\
 **Prefixes:**\
