@@ -73,20 +73,20 @@
 >**Protected Function:** `static void Calc_Delta_Time()`\
 **Protected Function:** `static void Calc_Elapsed_Time(GLFWwindow* p_main_window)`\
 **Protected Function:** `static void Wait()`
-#### static wchar_t* To_WChar(const char* p_msg)
+##### static wchar_t* To_WChar(const char* p_msg)
 >**Purpose:**\
 **Parameters:** X\
 **(1):**\
 **Purpose:**
-#### static char* To_Char(const wchar_t* p_msg)
-#### static wchar_t* Evaluate_TWCStr(std::any p_str)
-#### static char* Evaluate_TCStr(std::any p_str)
-#### static std::wstring To_WString(const char* p_msg)
-#### static std::wstring To_WString(std::string p_msg)
-#### static std::string To_String(const wchar_t* p_msg)
-#### static std::string To_String(std::wstring p_msg)
-#### static std::wstring Evaluate_TWStr(std::any p_str)
-#### static std::string Evaluate_TStr(std::any p_str)
+##### static char* To_Char(const wchar_t* p_msg)
+##### static wchar_t* Evaluate_TWCStr(std::any p_str)
+##### static char* Evaluate_TCStr(std::any p_str)
+##### static std::wstring To_WString(const char* p_msg)
+##### static std::wstring To_WString(std::string p_msg)
+##### static std::string To_String(const wchar_t* p_msg)
+##### static std::string To_String(std::wstring p_msg)
+##### static std::wstring Evaluate_TWStr(std::any p_str)
+##### static std::string Evaluate_TStr(std::any p_str)
 ### Mutators
 >**Mutator:** `static void Set_Window_Width(const uint32_t&& p_window_width)`\
 **Mutator:** `static void Set_Window_Height(const uint32_t&& p_window_height)`\
