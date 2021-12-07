@@ -31,6 +31,30 @@
 ### Structures
 >**Structure:** Destroy_GLFW
 ### Macros
+>**Macro:** TO_WCHAR(c_str)\
+**Macro:** TO_CHAR(w_str)\
+**Macro:** TO_WSTRING(c_str)\
+**Macro:** TO_STRING(w_str)
+#### TO_WCHAR
+>**Purpose:** Converts char string to wchar_t string. Heap allocated.\
+**Parameters:** 1\
+**(1):** ANY_STRING_TYPE c_str\
+**Purpose:** A character string for conversion.
+#### TO_CHAR
+>**Purpose:** Converts wchar_t string to char string. Heap allocated.\
+**Parameters:** 1\
+**(1):** ANY_STRING_TYPE w_str\
+**Purpose:** A character string for conversion.
+#### TO_WSTRING
+>**Purpose:** Converts char string to wchar_t string. Heap allocated.\
+**Parameters:** 1\
+**(1):** ANY_STRING_TYPE c_str\
+**Purpose:** A character string for conversion.
+#### TO_STRING
+>**Purpose:** Converts wchar_t string to char string. Heap allocated.\
+**Parameters:** 1\
+**(1):** ANY_STRING_TYPE w_str\
+**Purpose:** A character string for conversion.
 ### Constructors
 >**No Constructor**
 ### Functions
