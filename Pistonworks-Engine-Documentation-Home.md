@@ -6,7 +6,7 @@ The pistonworks-engine documentation will be separated into first general inform
 **License:** BSD 3\
 **Language:** English\
 **Programming Language:** C++\
-**Language Version:** ISO C++20 Standard (/std:c++20)
+**Language Version:** ISO C++20 Standard (/std:c++20)\
 **Architecture:** x64
 # Style
 >**Style:** Snake Case\
