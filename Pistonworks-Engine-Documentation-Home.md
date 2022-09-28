@@ -16,4 +16,4 @@ The pistonworks-engine documentation will be separated into first general inform
 `v_` -> Temporary Variable
 # Pictures
 >**Engine Console**\
-<a href="https://ibb.co/PmFvLYP"><img src="https://i.ibb.co/gjmL27f/Engine-Console.png" alt="Engine-Console" border="0"></a>
+![](https://media.discordapp.net/attachments/770631458012397609/1021963280262123622/border.PNG)
